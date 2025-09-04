@@ -1,0 +1,6 @@
+2025/09/01 10:31:13 Echo server listening on port 4000 with 2MB buffers
+2025/09/01 10:31:23 Echo Server Metrics: packets=0 bytes=0 errors=0
+2025/09/01 10:31:33 Echo Server Metrics: packets=0 bytes=0 errors=0
+2025/09/01 10:31:43 Echo Server Metrics: packets=10 bytes=1720 errors=0
+2025/09/01 10:31:53 Echo Server Metrics: packets=10 bytes=1720 errors=0
+2025/09/01 10:32:03 Echo Server Metrics: packets=10 bytes=1720 errors=0

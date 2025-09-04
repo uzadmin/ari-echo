@@ -1,0 +1,10 @@
+2025/09/01 10:29:01 Creating ARI client for Asterisk: localhost:8088
+2025/09/01 10:29:01 Creating event client for ourselves: 0.0.0.0:9090
+2025/09/01 10:29:01 ARI client baseURL: localhost:8088
+2025/09/01 10:29:01 Event client baseURL: 0.0.0.0:9090
+2025/09/01 10:29:01 Starting ARI Service on 0.0.0.0:9090
+2025/09/01 10:29:01 Application ari-app already registered
+2025/09/01 10:29:01 Connecting to Asterisk ARI at ws://localhost:8088/ari/events?api_key=ari:ari&app=ari-app
+2025/09/01 10:29:01 Connected to Asterisk ARI
+2025/09/01 10:29:01 WebSocket connection established successfully
+2025/09/01 10:29:01 HTTP server error: listen tcp 0.0.0.0:9090: bind: address already in use

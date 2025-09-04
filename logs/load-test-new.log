@@ -1,0 +1,83 @@
+2025/09/01 10:31:38 Starting load test: 5 calls for 30000 ms with 100 ms delay between calls
+2025/09/01 10:31:38 Making call with ID: load_test_call_0
+2025/09/01 10:31:38 Making ARI request to: http://localhost:8088/ari/channels
+2025/09/01 10:31:38 Request body: {"endpoint":"Local/echo@ari-context","app":"ari-app","appArgs":["load_test_call_0"],"callerId":"load_test_call_0","timeout":30,"variables":{"LOAD_TEST_CALL_ID":"load_test_call_0"}}
+2025/09/01 10:31:38 Response status: 200, body: {"id":"1756722698.0","name":"Local/echo@ari-context-00000000;1","state":"Down","protocol_id":"","caller":{"name":"load_test_call_0","number":""},"connected":{"name":"load_test_call_0","number":""},"accountcode":"","dialplan":{"context":"ari-context","exten":"echo","priority":1,"app_name":"AppDial2","app_data":"(Outgoing Line)"},"creationtime":"2025-09-01T10:31:38.687+0000","language":"en"}
+2025/09/01 10:31:38 Successfully originated call load_test_call_0 with channel ID: 1756722698.0
+2025/09/01 10:31:38 Call load_test_call_0 waiting for duration or cancellation
+2025/09/01 10:31:38 Making call with ID: load_test_call_1
+2025/09/01 10:31:38 Making ARI request to: http://localhost:8088/ari/channels
+2025/09/01 10:31:38 Request body: {"endpoint":"Local/echo@ari-context","app":"ari-app","appArgs":["load_test_call_1"],"callerId":"load_test_call_1","timeout":30,"variables":{"LOAD_TEST_CALL_ID":"load_test_call_1"}}
+2025/09/01 10:31:38 Response status: 200, body: {"id":"1756722698.3","name":"Local/echo@ari-context-00000001;1","state":"Down","protocol_id":"","caller":{"name":"load_test_call_1","number":""},"connected":{"name":"load_test_call_1","number":""},"accountcode":"","dialplan":{"context":"ari-context","exten":"echo","priority":1,"app_name":"AppDial2","app_data":"(Outgoing Line)"},"creationtime":"2025-09-01T10:31:38.776+0000","language":"en"}
+2025/09/01 10:31:38 Successfully originated call load_test_call_1 with channel ID: 1756722698.3
+2025/09/01 10:31:38 Call load_test_call_1 waiting for duration or cancellation
+2025/09/01 10:31:38 Making call with ID: load_test_call_2
+2025/09/01 10:31:38 Making ARI request to: http://localhost:8088/ari/channels
+2025/09/01 10:31:38 Request body: {"endpoint":"Local/echo@ari-context","app":"ari-app","appArgs":["load_test_call_2"],"callerId":"load_test_call_2","timeout":30,"variables":{"LOAD_TEST_CALL_ID":"load_test_call_2"}}
+2025/09/01 10:31:38 Response status: 200, body: {"id":"1756722698.5","name":"Local/echo@ari-context-00000002;1","state":"Down","protocol_id":"","caller":{"name":"load_test_call_2","number":""},"connected":{"name":"load_test_call_2","number":""},"accountcode":"","dialplan":{"context":"ari-context","exten":"echo","priority":1,"app_name":"AppDial2","app_data":"(Outgoing Line)"},"creationtime":"2025-09-01T10:31:38.878+0000","language":"en"}
+2025/09/01 10:31:38 Successfully originated call load_test_call_2 with channel ID: 1756722698.5
+2025/09/01 10:31:38 Call load_test_call_2 waiting for duration or cancellation
+2025/09/01 10:31:38 Making call with ID: load_test_call_3
+2025/09/01 10:31:38 Making ARI request to: http://localhost:8088/ari/channels
+2025/09/01 10:31:38 Request body: {"endpoint":"Local/echo@ari-context","app":"ari-app","appArgs":["load_test_call_3"],"callerId":"load_test_call_3","timeout":30,"variables":{"LOAD_TEST_CALL_ID":"load_test_call_3"}}
+2025/09/01 10:31:38 Response status: 200, body: {"id":"1756722698.8","name":"Local/echo@ari-context-00000003;1","state":"Down","protocol_id":"","caller":{"name":"load_test_call_3","number":""},"connected":{"name":"load_test_call_3","number":""},"accountcode":"","dialplan":{"context":"ari-context","exten":"echo","priority":1,"app_name":"AppDial2","app_data":"(Outgoing Line)"},"creationtime":"2025-09-01T10:31:38.979+0000","language":"en"}
+2025/09/01 10:31:38 Successfully originated call load_test_call_3 with channel ID: 1756722698.8
+2025/09/01 10:31:38 Call load_test_call_3 waiting for duration or cancellation
+2025/09/01 10:31:39 Making call with ID: load_test_call_4
+2025/09/01 10:31:39 Making ARI request to: http://localhost:8088/ari/channels
+2025/09/01 10:31:39 Request body: {"endpoint":"Local/echo@ari-context","app":"ari-app","appArgs":["load_test_call_4"],"callerId":"load_test_call_4","timeout":30,"variables":{"LOAD_TEST_CALL_ID":"load_test_call_4"}}
+2025/09/01 10:31:39 Response status: 200, body: {"id":"1756722699.11","name":"Local/echo@ari-context-00000004;1","state":"Down","protocol_id":"","caller":{"name":"load_test_call_4","number":""},"connected":{"name":"load_test_call_4","number":""},"accountcode":"","dialplan":{"context":"ari-context","exten":"echo","priority":1,"app_name":"AppDial2","app_data":"(Outgoing Line)"},"creationtime":"2025-09-01T10:31:39.082+0000","language":"en"}
+2025/09/01 10:31:39 Successfully originated call load_test_call_4 with channel ID: 1756722699.11
+2025/09/01 10:31:39 Call load_test_call_4 waiting for duration or cancellation
+2025/09/01 10:32:08 Call load_test_call_4 duration completed or cancelled
+2025/09/01 10:32:08 Attempting to hang up channel 1756722699.11 for call load_test_call_4
+2025/09/01 10:32:08 Attempting to hangup channel 1756722699.11
+2025/09/01 10:32:08 Call load_test_call_3 duration completed or cancelled
+2025/09/01 10:32:08 Attempting to hang up channel 1756722698.8 for call load_test_call_3
+2025/09/01 10:32:08 Attempting to hangup channel 1756722698.8
+2025/09/01 10:32:08 Call load_test_call_0 duration completed or cancelled
+2025/09/01 10:32:08 Attempting to hang up channel 1756722698.0 for call load_test_call_0
+2025/09/01 10:32:08 Attempting to hangup channel 1756722698.0
+2025/09/01 10:32:08 Call load_test_call_2 duration completed or cancelled
+2025/09/01 10:32:08 Attempting to hang up channel 1756722698.5 for call load_test_call_2
+2025/09/01 10:32:08 Attempting to hangup channel 1756722698.5
+2025/09/01 10:32:08 Call load_test_call_1 duration completed or cancelled
+2025/09/01 10:32:08 Attempting to hang up channel 1756722698.3 for call load_test_call_1
+2025/09/01 10:32:08 Successfully hung up channel 1756722698.8
+2025/09/01 10:32:08 Successfully hung up channel 1756722698.0
+2025/09/01 10:32:08 Successfully hung up channel 1756722699.11
+2025/09/01 10:32:08 Successfully hung up channel 1756722698.5
+2025/09/01 10:32:08 Attempting to hangup channel 1756722698.3
+2025/09/01 10:32:08 Successfully hung up channel 1756722698.0 for call load_test_call_0
+2025/09/01 10:32:08 Call load_test_call_0 completed with success: true
+2025/09/01 10:32:08 Successfully hung up channel 1756722698.3
+2025/09/01 10:32:08 Successfully hung up channel 1756722698.3 for call load_test_call_1
+2025/09/01 10:32:08 Call load_test_call_1 completed with success: true
+2025/09/01 10:32:08 Successfully hung up channel 1756722698.8 for call load_test_call_3
+2025/09/01 10:32:08 Call load_test_call_3 completed with success: true
+2025/09/01 10:32:08 Successfully hung up channel 1756722699.11 for call load_test_call_4
+2025/09/01 10:32:08 Call load_test_call_4 completed with success: true
+2025/09/01 10:32:08 Successfully hung up channel 1756722698.5 for call load_test_call_2
+2025/09/01 10:32:08 Call load_test_call_2 completed with success: true
+2025/09/01 10:32:08 Attempting to get ARI metrics from: http://localhost:9090/metrics
+2025/09/01 10:32:08 Trying to connect to metrics endpoint: http://localhost:9090/metrics
+2025/09/01 10:32:08 Successfully connected to metrics endpoint: http://localhost:9090/metrics
+
+=== LOAD TEST RESULTS ===
+Start Time: 2025-09-01 10:31:38
+End Time: 2025-09-01 10:32:08
+Duration: 30014 ms
+Total Calls: 5
+Successful Calls: 5
+Failed Calls: 0
+Success Rate: 100.00%
+Calls Per Second: 0.17
+
+Latency Metrics:
+  Avg RTT p50: 2.32 ms
+  Avg RTT p95: 2.32 ms
+  Avg RTT p99: 2.32 ms
+  Avg Late Ratio: 19.9584%
+  Avg Packet Loss: 0.0000%
+
+Results saved to: reports/load_test_report.json

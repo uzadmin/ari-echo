@@ -1,0 +1,35 @@
+ARI Service Load Test Summary Report
+===================================
+Generated: Mon Sep  1 10:32:10 UTC 2025
+Project: ARI Service with RTP Latency Measurement
+Location: /app
+
+Test Configuration:
+- Count: 5
+- Duration: 30000 ms
+- Delay Between Calls: 100 ms
+- Echo Server: localhost:4000
+- ARI Service: 0.0.0.0:21000-31000
+
+Test Result: SUCCESS
+
+Files Generated:
+- ARI Service Log: logs/ari-service.log
+- Echo Server Log: logs/echo-server.log
+- Load Test Results: reports/load_test_new_report.json
+
+Final Metrics:
+No metrics available
+
+To view detailed results:
+- Load test: cat reports/load_test_new_report.json
+- Service logs: cat logs/ari-service.log
+
+To restart services:
+- ARI Service: ./bin/ari-service
+- Echo Server: ./bin/echo-server
+- Load Test: ./bin/load-test-new
+
+Health Check:
+- ARI Service: curl http://localhost:9090/health
+- Metrics: curl http://localhost:9090/metrics

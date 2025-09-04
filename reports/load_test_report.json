@@ -1,0 +1,73 @@
+{
+  "start_time": "2025-09-01T10:31:38.675421592Z",
+  "end_time": "2025-09-01T10:32:08.689178176Z",
+  "duration_ms": 30014,
+  "concurrent_calls": 5,
+  "total_calls": 5,
+  "successful_calls": 5,
+  "failed_calls": 0,
+  "success_rate": 100,
+  "calls_per_second": 0.16658892516825483,
+  "call_details": [
+    {
+      "call_id": "load_test_call_0",
+      "channel_id": "1756722698.0",
+      "start_time": "2025-09-01T10:31:38.675450509Z",
+      "end_time": "2025-09-01T10:32:08.688218384Z",
+      "success": true,
+      "latency_p50": 11.599073548875024,
+      "latency_p95": 11.599073548875024,
+      "latency_p99": 11.599073548875024,
+      "late_ratio": 0.9979211943683266
+    },
+    {
+      "call_id": "load_test_call_1",
+      "channel_id": "1756722698.3",
+      "start_time": "2025-09-01T10:31:38.775631259Z",
+      "end_time": "2025-09-01T10:32:08.688540509Z",
+      "success": true,
+      "latency_p50": 11.599073548875024,
+      "latency_p95": 11.599073548875024,
+      "latency_p99": 11.599073548875024,
+      "late_ratio": 0.9979211943683266
+    },
+    {
+      "call_id": "load_test_call_3",
+      "channel_id": "1756722698.8",
+      "start_time": "2025-09-01T10:31:38.978619384Z",
+      "end_time": "2025-09-01T10:32:08.688692384Z",
+      "success": true,
+      "latency_p50": 11.599073548875024,
+      "latency_p95": 11.599073548875024,
+      "latency_p99": 11.599073548875024,
+      "late_ratio": 0.9979211943683266
+    },
+    {
+      "call_id": "load_test_call_4",
+      "channel_id": "1756722699.11",
+      "start_time": "2025-09-01T10:31:39.081324843Z",
+      "end_time": "2025-09-01T10:32:08.688876967Z",
+      "success": true,
+      "latency_p50": 11.599073548875024,
+      "latency_p95": 11.599073548875024,
+      "latency_p99": 11.599073548875024,
+      "late_ratio": 0.9979211943683266
+    },
+    {
+      "call_id": "load_test_call_2",
+      "channel_id": "1756722698.5",
+      "start_time": "2025-09-01T10:31:38.877695759Z",
+      "end_time": "2025-09-01T10:32:08.689058051Z",
+      "success": true,
+      "latency_p50": 11.599073548875024,
+      "latency_p95": 11.599073548875024,
+      "latency_p99": 11.599073548875024,
+      "late_ratio": 0.9979211943683266
+    }
+  ],
+  "avg_latency_p50": 2.319814709775005,
+  "avg_latency_p95": 2.319814709775005,
+  "avg_latency_p99": 2.319814709775005,
+  "avg_late_ratio": 0.19958423887366533,
+  "avg_packet_loss": 0
+}
